@@ -1,8 +1,10 @@
-# 📊 Job Operations Dashboard
+## 📊 Dashboard Preview
 
-An interactive business intelligence dashboard built with
-Python, Streamlit, Pandas and Plotly.
+### 1. Executive Overview
+![Executive Overview](dashboard.png)
 
-## 🖥️ Dashboard Preview
+### 2. Operational Analysis
+![Operational Analysis](operations.png)
 
-![Job Operations Dashboard](dashboard.png)
+### 3. Financial Analysis
+![Financial Analysis](financial.png)
